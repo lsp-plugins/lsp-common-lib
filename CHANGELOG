@@ -2,6 +2,9 @@
 * RECENT CHANGES
 *******************************************************************************
 
+=== 1.0.52 ===
+
+
 === 1.0.51 ===
 * Added environment configuration checking routines.
 * Updated ASIMD instruction set detection for MacOS (contributed by 
